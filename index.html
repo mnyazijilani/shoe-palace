@@ -1,210 +1,347 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <!-- link to javascript file -->
-    <link rel="stylesheet" href="js/bootstrap.js" />
-    <link rel="stylesheet" href="css/bootstrap.css" />
-  </head>
-  <body>
-    <section class="row">
-		<h1 class="text-center">Sneakers World</h1>
-      	<h2>Nike</h2>
 
-		<div class="col-md-3 text-center">
-          <img
-            src="IMAGES/nike-6485030_1280.jpg"
-            alt="shoes"
-            width="230px"
-            height="230px"
-          />
-          <h4>Nike Air Force</h4>
-          <p>
-            Nike Air Force shoes are known for their comfort and durability.
-            They are made from high-quality materials that provide excellent
-            support and cushioning for the feet.
-          </p>
-          <b class="text-success"> Kshs 2200</b><br /><br />
-          <span class="bg-danger">10% OFF</span>
-        </div>
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Document</title>
+	<!-- link to javascript file -->
+	<script src="js/bootstrap.js"></script>
+	<!-- link css  -->
+	<link rel="stylesheet" href="css/bootstrap.css" />
 
-		<div class="col-md-3 text-center">
-          <img
-            src="IMAGES/sneaker-4687823_1280.jpg"
-            alt="shoes"
-            width="230px"
-            height="230px"
-          />
-          <h4>Nike Air Max</h4>
-          <p>
-            Nike Air Max shoes are known for their comfort and durability. They
-            are made from high-quality materials that provide excellent support
-            and cushioning for the feet.
-          </p>
-          <b class="text-success">Kshs 3500</b><br /><br />
-          <span class="bg-danger">12%OFF</span>
-        </div>
+</head>
 
-		<div class="col-md-3 text-center">
-          <img
-            src="IMAGES/sneakers-5578127_1280.jpg"
-            alt="shoes"
-            width="230px"
-            height="230px"
-          />
-          <h4>Nike Revolution</h4>
-          <p>
-            Nike revolution shoes are known for their comfort and
-            durability.They are made from high-quality materials that provide
-            excellent support and cushioning for the feet.
-          </p>
-          <b class="text-success">Kshs 4000</b><br /><br />
-          <span class="bg-danger">13% OFF</span>
-        </div>
+<body class="bg-info">
+	<div class="container-fluid">
+		<!-- navbar goes here  -->
+		<!-- section 1 -->
+		<!-- it contains the navigation bar  -->
+		<section class="row">
+			<div class="col-md-12">
+				<!-- a nav with navbar content  -->
+				<nav class="navbar navbar-expand-md bg-dark text-light">
+					<a href="" class=" navbar-brand text-light"><img src="IMAGES/logo-sp.png" alt="" width="500px"></a>
+					<button class="navbar-toggler" data-bs-target="#navbarcollapse" data-bs-toggle="collapse">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+					<!-- a division containg the links -->
+					<div class="collapse navbar-collapse" id="navbarcollapse">
+						<div class="navbar-nav">
+							<a href="index.html" class="nav-link text-light">Home</a>
+							<a href="more.html" class="nav-link text-light">More</a>
+							<a href="" class="nav-link text-light ">Help</a>
+							<a href="" class="nav-link text-light ">Contact Us</a>
+						</div>
+					</div>
+				</nav>
+			</div>
+		</section>
+		<!-- end of section 1 -->
 
-		<div class="col-md-3 text-center">
-          <img
-            src="IMAGES/lebron-5048790_1280.jpg"
-            alt="shoes"
-            width="230px"
-            height="230px"
-          />
-          <h4>Nike Air Jordan</h4>
-          <p>
-            Nike are one of the most popular brands in the world.Most people
-            consider them as the best in the industry.They cost at a cheap price
-            of Kshs 5000.
-          </p>
-          <b class="text-success">Kshs5000</b><br /><br />
-          <span class="bg-danger">23% OFF</span>
-        </div>
-      </div>
+		<!-- carousel goes here  -->
+		<section class="row">
+			<div class="col-md-12">
+				<div id="carouselExampleCaptions" class="carousel slide">
+					<div class="carousel-indicators">
+						<button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0"
+							class="active" aria-current="true" aria-label="Slide 1"></button>
+						<button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+							aria-label="Slide 2"></button>
+						<button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+							aria-label="Slide 3"></button>
+					</div>
+					<div class="carousel-inner">
+						<div class="carousel-item active">
+							<img src="IMAGES/A15022C_K_08X1.jpg" class="d-block w-100" height="700px" alt="...">
+							<div class="carousel-caption d-none d-md-block">
+								<h5 class="text-warning">Desinger Shoes</h5>
+								<p class="text-warning">Fashion goes hand in hand with art and its quite clear when you
+									see the type of shoes we sell.</p>
+							</div>
+						</div>
+						<div class="carousel-item">
+							<img src="IMAGES/A12975C_J_08X1.webp" class="d-block w-100" height="700px" alt="...">
+							<div class="carousel-caption d-none d-md-block">
+								<h5 class="text-danger">Twinning in style</h5>
+								<p class="text-danger">We offer our customers an opportunity to share style with the
+									people we love. </p>
+							</div>
+						</div>
+						<div class="carousel-item">
+							<img src="IMAGES/A15490C_A_08X1.webp" class="d-block w-100" height="700px" alt="...">
+							<div class="carousel-caption d-none d-md-block">
+								<h5 class="text-dark">Living the life of style</h5>
+								<p class="text-dark">Its more about the beauty the comes around when wear our shoes.</p>
+							</div>
+						</div>
+					</div>
+					<button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+						data-bs-slide="prev">
+						<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+						<span class="visually-hidden">Previous</span>
+					</button>
+					<button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+						data-bs-slide="next">
+						<span class="carousel-control-next-icon" aria-hidden="true"></span>
+						<span class="visually-hidden">Next</span>
+					</button>
+				</div>
+			</div>
+		</section>
+		<!-- section 3 -->
+
+		<section class="row">
+			<h1 class="text-center">Shoe Palace</h1>
+			<h2 class="text-light text-center bg-dark">Nike</h2>
+			<!-- child1  -->
+
+			<div class="col-md-3 text-center">
+				<img src="IMAGES/nike-6485030_1280.jpg" alt="shoes" width="230px" height="230px" />
+				<h4>Nike Air Force</h4>
+				<p>
+					Nike Air Force shoes are known for their comfort and durability.
+					They are made from high-quality materials that provide excellent
+					support and cushioning for the feet.
+				</p>
+				<b class="text-success"> Kshs 2200</b><br /><br />
+				<span class="bg-danger">10% OFF</span>
+			</div>
+			<!-- child2 -->
+			<div class="col-md-3 text-center">
+				<img src="IMAGES/sneaker-4687823_1280.jpg" alt="shoes" width="230px" height="230px" />
+				<h4>Nike Air Max</h4>
+				<p>
+					Nike Air Max shoes are known for their comfort and durability. They
+					are made from high-quality materials that provide excellent support
+					and cushioning for the feet.
+				</p>
+				<b class="text-success">Kshs 3500</b><br /><br />
+				<span class="bg-danger">12%OFF</span>
+			</div>
+			<!-- child3  -->
+			<div class="col-md-3 text-center">
+				<img src="IMAGES/sneakers-5578127_1280.jpg" alt="shoes" width="230px" height="230px" />
+				<h4>Nike Revolution</h4>
+				<p>
+					Nike revolution shoes are known for their comfort and
+					durability.They are made from high-quality materials that provide
+					excellent support and cushioning for the feet.
+				</p>
+				<b class="text-success">Kshs 4000</b><br /><br />
+				<span class="bg-danger">13% OFF</span>
+			</div>
+			<!-- child4  -->
+			<div class="col-md-3 text-center">
+				<img src="IMAGES/lebron-5048790_1280.jpg" alt="shoes" width="230px" height="230px" />
+				<h4>Nike Air Jordan</h4>
+				<p>
+					Nike are one of the most popular brands in the world.Most people
+					consider them as the best in the industry.They cost at a cheap price
+					of Kshs 5000.Its an affordable price and it comes in all sizes.
+				</p>
+				<b class="text-success">Kshs5000</b><br /><br />
+				<span class="bg-danger">23% OFF</span>
+			</div>
+	</div>
 
 	</section>
-
+	<hr>
+	<!-- end of section 3 -->
 	<section class="row">
+		<h2 class="text-light text-center bg-dark">Puma </h2>
 		<div class="col-md-6 text-center">
 			<img src="IMAGES/Suede-Classic-Sneakers-Unisex.avif" alt="shoes" width="100%" height="100%">
 		</div>
 
 		<div class="col-md-6">
-			<h4 class="text-center">Our History </h4>
-			<p>The shoes were invented by a person who wanted to make footwear that was comfortable and durable. The person who invented footwear was not only inspired by the need for protection and comfort but also showcasing the love of fashion .</p>
-			<b class="text-success">Kshs 4000</b> <br /><br />
-			<span class="bg-danger">20% OFF</span>
-	  	</div>
+			<h4 class="text-center fst-italic fw-semibold">HISTORY OF PUMA INNOVATION</h4>
+			<p class="text-center fst-italic fw-semibold">The shoes were invented by a person who wanted to make
+				footwear that was
+				comfortable and durable. The
+				person who invented footwear was not only inspired by the need for protection and comfort but also
+				showcasing the love of fashion .PUMA was founded in 1948 in Germany by Rudolf Dassler. Before that,
+				Rudolf and his younger brother Adolf (“Adi”) Dassler ran a shoe company together called Dassler Brothers
+				Shoe Factory.
 
-		 
+				They were very good at it—German athletes wore their shoes in the 1936 Olympics, including Jesse Owens,
+				who won four gold medals. Huge flex. </p>
+			<p class="fst-italic">We value history the forgotten theroies of innovations thats why we have give a short
+				preview of how the famous Puma shoes we invented its quite pleasing to have this fact in our hands </p>
+			<p class="text-center fst-italic fw-semibold">The shoes displayed now costs at 4000 thats quite a reasonable
+				price i can say .Its affordable to all personals and it has an offer of 20% discount.</p>
+			<b class="text-success text-center">Kshs 4000</b> <br /><br />
+			<span class="bg-danger text-center">20% OFF</span>
+		</div>
 
-		</section> <hr>
-<!-- end of section4 -->
-		<section class="row">
-			<!-- child1 -->
-			<div class="col-md-4 text-center">
-				<img src="IMAGES/converse-1476663_1280 (copy).jpg" alt="shoes" width="230px" height="230px">
-                 <h4>Converse Chuck Taylor</h4>
-				 <p>Converse shoes are known for their versatility and timeless style. They can be dressed up or down, making them suitable for various occasions. Whether you're going for a casual look or a more polished outfit, Converse shoes can complement your style.</p>
-				 <b class="text-success">Kshs 2300</b><br><br>
-				 <span class="bg-danger">12% off</span>
-		 	</div>
-			<!-- child2 -->
-			<div class="col-md-4 text-center">
-				<img src="IMAGES/converse-1935024_1280 (copy).jpg" alt="shoes" width="230px" height="230px">
-				<h4>Converse All Star</h4>
-				<p>Its important to note that these shoes are very comfortable and durable.The person who invented footwear was not only inspired by the need for protection and comfort but also showcasing the love of fashion .</p>
-				<b class="text-success">Kshs 3500 </b><br><br>
-				<span class="bg-danger">5%OFF</span>
-			</div>
-			<!-- child3 -->
-			 <div class="col-md-4 text-center">
-	<img src="IMAGES/A15490C_A_08X1.webp" alt="shoes" width="230px" height="230px">
-	<h4>Converse Classic</h4>
-	<p>Style and fashion go hand in hand .Once the design of such shoes was invent it was to consider the outter beauty of the customer the person is able to show the value ofbeauty through showcasing the shoes </p>
-	
-	<b class="text-success">kshs 3800</b> <br><br>
-	<span class="bg-danger">10% OFF</span>
 
-  </div>
 
-		</section>
-		<!-- end of section5 -->
-		<hr>
+	</section>
+	<hr>
+	<!-- end of section4 -->
+	<section class="row">
+		<h2 class="text-light bg-dark text-center">Converse</h2>
+		<!-- child1 -->
+		<div class="col-md-4 text-center">
+			<img src="IMAGES/converse-1476663_1280 (copy).jpg" alt="shoes" width="230px" height="230px">
+			<h4>Converse Chuck Taylor</h4>
+			<p>Converse shoes are known for their versatility and timeless style. They can be dressed up or down, making
+				them suitable for various occasions. Whether you're going for a casual look or a more polished outfit,
+				Converse shoes can complement your style.</p>
+			<b class="text-success">Kshs 2300</b><br><br>
+			<span class="bg-danger">12% off</span>
+		</div>
+		<!-- child2 -->
+		<div class="col-md-4 text-center">
+			<img src="IMAGES/converse-1935024_1280 (copy).jpg" alt="shoes" width="230px" height="230px">
+			<h4>Converse All Star</h4>
+			<p>Its important to note that these shoes are very comfortable and durable.The person who invented footwear
+				was not only inspired by the need for protection and comfort but also showcasing the love of fashion .
+			</p>
+			<b class="text-success">Kshs 3500 </b><br><br>
+			<span class="bg-danger">5%OFF</span>
+		</div>
+		<!-- child3 -->
+		<div class="col-md-4 text-center">
+			<img src="IMAGES/A15490C_A_08X1.webp" alt="shoes" width="230px" height="230px">
+			<h4>Converse Classic</h4>
+			<p>Style and fashion go hand in hand .Once the design of such shoes was invent it was to consider the outter
+				beauty of the customer the person is able to show the value ofbeauty through showcasing the shoes .Its
+				available in all sizes and its unisex</p>
 
-		<h2>New Balance</h2>
+			<b class="text-success">kshs 3800</b> <br><br>
+			<span class="bg-danger">10% OFF</span>
 
-		<section class="row">
-			<!-- child 1 -->
-			 <div class="col-md-3 text-center">
-				<img src="IMAGES/shoes-3695750_1280 (another copy).jpg" alt="shoes" width="230px" height="230px">
-				<h4>New Balance 574</h4>
-				<p>Its available in all sizes and colors .The good news in it is that it is very comfortable.</p>
-				<b class="text-success">Kshs 4500</b><br><br>
-				<span class="bg-danger">15% OFF</span>
-			 </div>
-<!-- child 2 -->
-			  <div class="col-md-3 text-center"> 
-	<img src="IMAGES/shoes-6223962_1280 (another copy).jpg" alt="shoes" width="230px" height="230px">
-	<h4>New Balance 990</h4>
-	<p>Its main cause of innovation was to provide the customer with comfort will wearing them so its considers the users comfort.</p>
-	<b class="text-success">Kshs 6500 </b><br><br>
-	<span class="bg-danger">18%OFF</span>
+		</div>
 
- </div>
-<!-- child 3 -->
- <div class="col-md-3">
-	<img src="IMAGES/shoes-3954838_1280 (copy).jpg" alt="shoes" width="230px" height="230px">
-	<h4>New Balance 999</h4>
-	<p>It encourages the user to make more  comfortable footwear.Its good for all ages .its good for use to know the customers interests in whatever they wear .</p>
-	<b class="text-success">kshs7800</b> <br><br>
-	<span class="bg-danger">25% OFF</span>
+	</section>
+	<!-- end of section5 -->
+	<hr>
 
-  </div>
-<!-- child 4 -->
-  <div class="col-md-3 text-center">
-	<img src="IMAGES/sneakers-3706746_1280 (another copy).jpg" alt="shoes" width="230px" height="230px">
-	<h4>New Balance 999</h4>
-	<p>Its main cause of innovation was to provide the customer with comfort will wearing them so its considers the users comfort.</p>
-	<b class="text-success">kshs 1800</b> <br><br>
-	<span class="bg-danger">35% OFF</span>
+	<h2 class="text-light text-center bg-dark">New Balance</h2>
 
-   </div>
-		</section>
-		<!-- end of section 6 -->
-        <hr>
-		<h2>Vans</h2>
+	<section class="row">
+		<!-- child 1 -->
+		<div class="col-md-3 text-center">
+			<img src="IMAGES/shoes-3695750_1280 (another copy).jpg" alt="shoes" width="230px" height="230px">
+			<h4>New Balance 574</h4>
+			<p>Its available in all sizes and colors .The good news in it is that it is very comfortable.Its fashionable
+				and can be wore by both genders </p>
+			<b class="text-success">Kshs 4500</b><br><br>
+			<span class="bg-danger">15% OFF</span>
+		</div>
+		<!-- child 2 -->
+		<div class="col-md-3 text-center">
+			<img src="IMAGES/shoes-6223962_1280 (another copy).jpg" alt="shoes" width="230px" height="230px">
+			<h4>New Balance 990</h4>
+			<p>Its main cause of innovation was to provide the customer with comfort will wearing them so its considers
+				the users comfort.</p>
+			<b class="text-success">Kshs 6500 </b><br><br>
+			<span class="bg-danger">18%OFF</span>
 
-		<section class="row">
-			<!-- child 1 -->
-			 <div class="col-md-4 text-center">
-				<img src="IMAGES/vans-shoes-5244832_1280 (another copy).jpg" alt="shoes" width="230px" height="230px">
-				<h4>Vans Old Skool</h4>
-				<p>Its available in all sizes and colors .The good news in it is that it is very comfortable.</p>
-				<b class="text-success">Kshs 3500</b><br><br>
-				<span class="bg-danger">15% OFF</span>
-			 </div>
-<!-- child 2 -->
- <div class="col-md-4 text-center"> 
-	<img src="IMAGES/beach-6544025_1280 (another copy).jpg" alt="shoes" width="230px" height="230px">
-	<h4>Vans Sk8-Hi</h4>
-	<p>Its availablein all shops and can be used with all genders its quite affordable can has a reasonable price</p>
-	<b class="text-success">Kshs 4500 </b><br><br>
-	<span class="bg-danger">18%OFF</span>
+		</div>
+		<!-- child 3 -->
+		<div class="col-md-3">
+			<img src="IMAGES/shoes-3954838_1280 (copy).jpg" alt="shoes" width="230px" height="230px">
+			<h4>New Balance 999</h4>
+			<p>It encourages the user to make more comfortable footwear.Its good for all ages. Its affordable and can be
+				wore by both genders
+			</p>
+			<b class="text-success">kshs7800</b> <br><br>
+			<span class="bg-danger">25% OFF</span>
 
- </div>
- <!-- child 3 -->
-  <div class="col-md-4 text-center">
-	<img src="IMAGES/man-8371871_1280 (another copy).jpg" alt="shoes" width="230px" height="230px">
-	<h4>Vans Authentic</h4>
-	<p>Its available in all sizes and colors .The good news in it is that it is very comfortable.</p>
-	<b class="text-success">kshs 5800</b> <br><br>
-	<span class="bg-danger">25% OFF</span>
+		</div>
+		<!-- child 4 -->
+		<div class="col-md-3 text-center">
+			<img src="IMAGES/sneakers-3706746_1280 (another copy).jpg" alt="shoes" width="230px" height="230px">
+			<h4>New Balance 998</h4>
+			<p>Its main cause of innovation was to provide the customer with comfort will wearing them so its considers
+				the users comfort and also consider both genders.</p>
+			<b class="text-success">kshs 1800</b> <br><br>
+			<span class="bg-danger">35% OFF</span>
 
-  </div>
+		</div>
+	</section>
+	<!-- end of section 6 -->
+	<hr>
+	<h2 class="text-light bg-dark text-center">Vans</h2>
 
-  </section>
-  <!-- end of section 7 -->
-     
-  </body>
+	<section class="row">
+		<!-- child 1 -->
+		<div class="col-md-4 text-center">
+			<img src="IMAGES/vans23.jpeg" alt="shoes" width="230px" height="230px">
+			<h4>Vans Old Skool</h4>
+			<p>Its available in all sizes and colors .The good news in it is that it is very comfortable.</p>
+			<b class="text-success">Kshs 3500</b><br><br>
+			<span class="bg-danger">15% OFF</span>
+		</div>
+		<!-- child 2 -->
+		<div class="col-md-4 text-center">
+			<img src="IMAGES/beach-6544025_1280 (another copy).jpg" alt="shoes" width="230px" height="230px">
+			<h4>Vans Sk8-Hi</h4>
+			<p>Its availablein all shops and can be used with all genders its quite affordable can has a reasonable
+				price</p>
+			<b class="text-success">Kshs 4500 </b><br><br>
+			<span class="bg-danger">18%OFF</span>
+
+		</div>
+		<!-- child 3 -->
+		<div class="col-md-4 text-center">
+			<img src="IMAGES/man-8371871_1280 (another copy).jpg" alt="shoes" width="230px" height="230px">
+			<h4>Vans Authentic</h4>
+			<p>Its available in all sizes and colors .The good news in it is that it is very comfortable.</p>
+			<b class="text-success">kshs 5800</b> <br><br>
+			<span class="bg-danger">25% OFF</span>
+
+		</div>
+
+	</section>
+	<hr>
+	<!-- end of section 7 -->
+
+
+
+	<!-- footer section  -->
+	<section class="row  bg-dark p-3">
+		<!-- child 1 -->
+		<div class="col-md-4">
+			<h2 class="text-center text-light">About us</h2>
+			<p class="text-light fst-italic">Shoe Palace main goal is to ensure our customers have nice fittings to
+				wear. We can be found in all socials and we have our main store at Mombasa Road new Airtel.We are happy
+				to welcome you to have the oppotunity to see our shoes and maybe it night be your lucky day you might
+				receive a discount .
+			</p>
+		</div>
+		<!-- child 2 -->
+		<div class="col-md-4">
+			<h2 class="text-light text-center">Contact us</h2>
+			<form action="">
+				<input type="email" placeholder="Enter your email " class="form-control"><br><br>
+				<textarea name="" id="" class="form-control" placeholder="Leave a comment"></textarea><br><br>
+				<input type="submit" value="Send Message" class="btn btn-outline-light">
+			</form>
+		</div>
+		<!-- child 3 -->
+		<div class="col-md-4">
+			<h2 class="text-center text-light">Stay connected</h2>
+			<a href="https:/facebook.com">
+				<img src="IMAGES/fb.png" alt="fb" width="50px" height="50px">
+			</a>
+			<a href="https:/instagram.com">
+				<img src="IMAGES/in.png" alt="ig" width="50px" height="50px">
+			</a>
+			<a href="https:/x.com">
+				<img src="IMAGES/x.png" alt="x" width="50px" height="50px">
+			</a>
+			<p class="text-light">You can get in touch with us at our social media platform @shoe palace</p>
+
+		</div>
+	</section>
+	<!-- end of section -->
+	</div>
+	<footer class="p-3 text-center bg-dark text-light">
+		<b class="fst-italic fw-semibold">Developed by Hildah &copy; 2026. All Rights Reserved</b>
+	</footer>
+</body>
+
 </html>
